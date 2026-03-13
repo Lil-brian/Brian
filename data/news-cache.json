@@ -1,0 +1,39 @@
+{
+  "date": "2026-03-13",
+  "updatedAt": "2026-03-13T00:00:00.000Z",
+  "fallback": true,
+  "items": [
+    {
+      "title": "联合国安理会就多地冲突局势召开紧急会议",
+      "link": "https://news.un.org/",
+      "source": "UN News",
+      "isoDate": "2026-03-13T00:00:00.000Z",
+      "contentSnippet": "联合国呼吁冲突各方克制并推动人道主义救援通道。",
+      "score": 8.6
+    },
+    {
+      "title": "多国央行释放政策信号，全球市场关注通胀路径",
+      "link": "https://www.reuters.com/world/",
+      "source": "Reuters World",
+      "isoDate": "2026-03-13T00:00:00.000Z",
+      "contentSnippet": "投资者评估主要经济体货币政策前景及增长风险。",
+      "score": 8.3
+    },
+    {
+      "title": "极端天气持续影响多个地区，减灾与重建压力上升",
+      "link": "https://www.bbc.com/news/world",
+      "source": "BBC World",
+      "isoDate": "2026-03-13T00:00:00.000Z",
+      "contentSnippet": "多地遭遇洪水与高温，基础设施和农业承压。",
+      "score": 8.1
+    },
+    {
+      "title": "国际能源与粮食供应链恢复缓慢，价格波动仍存",
+      "link": "https://www.aljazeera.com/",
+      "source": "Al Jazeera",
+      "isoDate": "2026-03-13T00:00:00.000Z",
+      "contentSnippet": "行业机构预计局部区域供需矛盾短期仍将持续。",
+      "score": 7.9
+    }
+  ]
+}
