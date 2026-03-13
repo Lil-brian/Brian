@@ -1,0 +1,11 @@
+{
+  "name": "daily-world-news",
+  "version": "1.0.0",
+  "description": "稳定运行的每日世界重要新闻网页",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  }
+}

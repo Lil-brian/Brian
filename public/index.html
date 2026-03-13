@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>每日世界重要新闻</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>🗞️ 每日世界重要新闻</h1>
+        <p class="subtitle">自动聚合多家权威媒体，按重要性排序，每日更新。</p>
+        <div class="meta" id="meta">正在加载今日新闻...</div>
+        <button id="refreshBtn">手动刷新</button>
+      </header>
+
+      <section id="newsList" class="news-list"></section>
+
+      <template id="newsItemTemplate">
+        <article class="news-item">
+          <h2><a target="_blank" rel="noopener noreferrer"></a></h2>
+          <div class="news-info"></div>
+        </article>
+      </template>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
